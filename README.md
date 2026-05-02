@@ -8,5 +8,3 @@ Här är länkar till våra olika projekt:
 
 
 Om du går till något av projekten kan du även skapa pull requests vilket underlättar för oss och gör att din idé fortare kan bli verklighet.
-
-Tack!
